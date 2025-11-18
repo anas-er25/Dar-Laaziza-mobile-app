@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@drawable/item_background"
+    android:layout_margin="8dp">
+
+    <ImageView
+        android:id="@+id/platImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/tajine_poulet"
+        android:contentDescription="@string/plat_image"
+        android:layout_marginEnd="12dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/platNom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nom du Plat"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_toLeftOf="@+id/badgePlatJour" />
+
+            <View
+                android:id="@+id/badgePlatJour"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="@drawable/badge_plat_jour"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="8dp"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/platPrix"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.00 DH"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_dark"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/platDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description du plat"
+            android:textSize="14sp"
+            android:textColor="@color/gray_dark"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/btnAjouterPanier"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="Ajouter"
+            android:textSize="12sp"
+            android:backgroundTint="@color/green_dark"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="8dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

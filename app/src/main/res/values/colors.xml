@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs de base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Violet Material Design (celui utilisé pour tabIndicatorColor et tabSelectedTextColor) -->
+    <color name="purple_700">#7B1FA2</color>   <!-- Violet foncé principal -->
+    <color name="purple_500">#9C27B0</color>   <!-- Un peu plus clair, au cas où tu en auras besoin -->
+
+    <!-- Quelques couleurs bonus marocaines pour ton thème Dar Laaziza (tu vas adorer) -->
+    <color name="maroc_or">#FFD700</color>      <!-- Or pour les textes "Dar Laaziza" -->
+    <color name="maroc_rouge">#D35400</color>   <!-- Rouge tajine/orange brûlé -->
+    <color name="maroc_vert">#27AE60</color>    <!-- Vert menthe / bouton commande -->
+    <color name="maroc_violet">#8E44AD</color>  <!-- Violet admin -->
+    <color name="green_dark">#27AE60</color>
+    <color name="gray_dark">#666666</color>
+    <color name="gray_light">#F0F0F0</color>
+    <color name="red">#FF4444</color>
+    <color name="green_light">#81C784</color>
+    <color name="background_gray">#F8F9FA</color>
+    <color name="ic_launcher_background">#D35400</color>
+</resources>

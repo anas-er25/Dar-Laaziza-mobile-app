@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base du tajine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,84 C70.5685,84 84,70.5685 84,54 C84,37.4315 70.5685,24 54,24 C37.4315,24 24,37.4315 24,54 C24,70.5685 37.4315,84 54,84 Z" />
+
+    <!-- Corps du tajine -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M44,44 L64,44 C66.2091,44 68,45.7909 68,48 L68,64 C68,66.2091 66.2091,68 64,68 L44,68 C41.7909,68 40,66.2091 40,64 L40,48 C40,45.7909 41.7909,44 44,44 Z" />
+
+    <!-- Couvercle du tajine -->
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M44,40 L64,40 C67.3137,40 70,42.6863 70,46 L70,48 C70,51.3137 67.3137,54 64,54 L44,54 C40.6863,54 38,51.3137 38,48 L38,46 C38,42.6863 40.6863,40 44,40 Z" />
+
+    <!-- Poignée du couvercle -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M52,34 L56,34 C57.1046,34 58,34.8954 58,36 L58,40 C58,41.1046 57.1046,42 56,42 L52,42 C50.8954,42 50,41.1046 50,40 L50,36 C50,34.8954 50.8954,34 52,34 Z" />
+
+    <!-- Fumée -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M54,30 C54,30 52,26 56,24 C60,22 58,28 58,28 C58,28 60,24 64,26 C68,28 66,30 66,30 C66,30 68,28 70,30 C72,32 70,34 70,34 L54,34 L54,30 Z" />
+
+    <!-- Motif décoratif sur le tajine -->
+    <path
+        android:fillColor="#D35400"
+        android:pathData="M46,50 L50,50 L50,54 L46,54 Z M52,50 L56,50 L56,54 L52,54 Z M58,50 L62,50 L62,54 L58,54 Z M46,58 L50,58 L50,62 L46,62 Z M52,58 L56,58 L56,62 L52,62 Z M58,58 L62,58 L62,62 L58,62 Z" />
+</vector>

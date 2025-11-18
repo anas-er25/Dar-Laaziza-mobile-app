@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_tajine">
+    <!-- Ajouter dans le RelativeLayout de activity_main.xml -->
+    <ImageButton
+        android:id="@+id/btnMusicControl"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_music_on"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_margin="16dp"
+        android:contentDescription="Contrôle musique" />
+
+    <!-- Filtre sombre pour rendre le texte plus lisible -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66000000" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="serif"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:text="Dar Laaziza"
+            android:textColor="#FFD700"
+            android:textSize="42sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="60dp"/>
+
+        <Button
+            android:id="@+id/btnMenu"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Voir le Menu"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#D35400"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnCommande"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Passer Commande"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#27AE60"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Mode Admin"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#8E44AD"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+    <!-- Petit crédit discret en bas (optionnel) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bssahha ❤️"
+        android:textColor="#ECF0F1"
+        android:textSize="14sp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="24dp"/>
+
+</RelativeLayout>

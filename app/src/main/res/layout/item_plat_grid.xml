@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp"
+    android:background="@drawable/item_background"
+    android:layout_margin="4dp">
+
+    <ImageView
+        android:id="@+id/gridPlatImage"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/tajine_poulet"
+        android:contentDescription="@string/plat_image" />
+
+    <View
+        android:id="@+id/gridBadgePlatJour"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="@drawable/badge_plat_jour"
+        android:layout_alignTop="@id/gridPlatImage"
+        android:layout_alignEnd="@id/gridPlatImage"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="4dp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_below="@id/gridPlatImage">
+
+        <TextView
+            android:id="@+id/gridPlatNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom du Plat"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/gridPlatPrix"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0.00 DH"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_dark"
+            android:layout_marginTop="2dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>
